@@ -1,10 +1,21 @@
 
-1. Designers: Praveen Sanal,
-                Sakshi Shanbhag,
-                Vinod Patil,
-                Prashant,Bhajantri
-2. Clients: Gurudatt Pharmaceutical Company
-3. Users: Medical Shop Owner
+## 1. Designers:  
+Praveen Sanal,
+
+                
+Sakshi Shanbhag,
+
+               
+ Vinod Patil,
+
+               
+ Prashant,Bhajantri
+
+## 2. Clients: 
+Gurudatt Pharmaceutical Company
+
+## 3. Users:
+ Medical Shop Owner
 
 |sl.NO|Questions such as|This question helps the designer to|
 |---|---|---|
@@ -21,7 +32,7 @@
 
 
 
-Obtain the information through basic survey and customer interaction and arrive at requirements
+## Obtain the information through basic survey and customer interaction and arrive at requirements
 
 |sl.NO|Observation and from Lit.Survey|Requirements|
 |---|---|---|
@@ -33,7 +44,7 @@ Obtain the information through basic survey and customer interaction and arrive 
 
 
 
-1.1 Identify client’s objectives
+## 1.1 Identify client’s objectives
 
 Step 1: Prepare a list of design objectives
 
@@ -47,7 +58,7 @@ Step 1: Prepare a list of design objectives
 
 
 
-1.2 Prioritize the identified design objectives
+## 1.2 Prioritize the identified design objectives
 
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
 
@@ -58,3 +69,15 @@ Priority among various objectives is set through a technique called Pair-wise Co
 |Affordable|0|*****|0|1|1|
 |User friendly|0|0|0|*****|0|
 
+
+
+
+
+I1.Safety
+
+2.Efficiency
+
+3.Affordable
+
+4.User friendly
+   
