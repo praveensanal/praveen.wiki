@@ -81,3 +81,33 @@ I1.Safety
 
 4.User friendly
    
+## Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows
+
+### Problem definition version1.1
+
+Design a machine for a medical user which should be safe and highly efficient for the user and it should be affordable to all medical shops and user friendly
+|---|
+
+## 1.3 Identify constraints
+
+1.Machine should cost between 20000 to 25000
+
+2.Weight of the machine should not exceed more then 15 kg
+
+3.Machine size should be 5×3
+
+Problem definition version 1.2
+
+Design a machine for a medical user such that its cost lies between Rs.20000 – Rs.25000 & it’s weight should not exceed 10 kg and should fit in 4×3 sq. ft
+|---|
+
+## 1.3 Establish functions
+
+1.identify the batch no. of medicines
+
+2.fetch the medicines
+
+### Problem definition version 1.3
+
+Design a machine having a good sensing technology such that it is able to identify the batch no. of the medicines, fetch the medicines, separate the different medicines and Display the bill and cost.
+|---|
